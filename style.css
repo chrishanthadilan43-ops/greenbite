@@ -236,7 +236,7 @@ input, select, textarea {
 
 #workout-plan {
   margin: 20px auto;
-  padding: auto;
+  padding: 10px;
   background: rgb(195, 232, 204);
   border-radius: 300px;
   text-align: center;
